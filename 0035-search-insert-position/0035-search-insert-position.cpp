@@ -6,12 +6,9 @@ public:
         {
             if(arr[i]>=target)
             return i;
-
-            if(i==arr.size()-1)
-            return arr.size();
             
         }
-        return 0;
+        return arr.size();
         
     }
 };
