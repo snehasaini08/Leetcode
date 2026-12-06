@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/snehasaini08/Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/snehasaini08/Leetcode/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/snehasaini08/Leetcode/tree/master/0412-fizz-buzz) |
+| [1108-defanging-an-ip-address](https://github.com/snehasaini08/Leetcode/tree/master/1108-defanging-an-ip-address) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/snehasaini08/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Stack
 |  |
