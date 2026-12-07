@@ -1,17 +1,28 @@
 class Solution {
 public:
-    int findMin(vector<int>& nums) {
+    int findMin(vector<int>& arr) {
 
-        //brute force 
-        int min = nums[0];
+        //optimized
 
-        for(int i=0; i< nums.size() ; i++)
+        int start =0 , end = arr.size()-1 , ans = arr[0];
+
+        while(start <= end)
         {
-            if(nums[i] <= min)
-            min = nums[i];
+            int mid = start + ( end - start ) / 2;
+
+            // left side sorted array 
+
+            if ( arr[mid] >= arr[0] )
+            start = mid + 1;
+            else 
+            {
+                ans = arr[mid]; //right side sorted array
+                end = mid - 1;
+            }
+
         }
 
-        return min;
+        return ans ;
         
     }
 };
