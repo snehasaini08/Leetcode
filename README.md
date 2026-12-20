@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/snehasaini08/Leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/snehasaini08/Leetcode/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/snehasaini08/Leetcode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/snehasaini08/Leetcode/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/snehasaini08/Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/snehasaini08/Leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/snehasaini08/Leetcode/tree/master/0258-add-digits) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/snehasaini08/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/snehasaini08/Leetcode/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/snehasaini08/Leetcode/tree/master/0070-climbing-stairs) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -180,4 +182,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1859-sorting-the-sentence](https://github.com/snehasaini08/Leetcode/tree/master/1859-sorting-the-sentence) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/snehasaini08/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
