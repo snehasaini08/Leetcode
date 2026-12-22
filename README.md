@@ -83,15 +83,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/snehasaini08/Leetcode/tree/master/0507-perfect-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/snehasaini08/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/snehasaini08/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [2427-number-of-common-factors](https://github.com/snehasaini08/Leetcode/tree/master/2427-number-of-common-factors) |
 ## Enumeration
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/snehasaini08/Leetcode/tree/master/0204-count-primes) |
+| [2427-number-of-common-factors](https://github.com/snehasaini08/Leetcode/tree/master/2427-number-of-common-factors) |
 ## Number Theory
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/snehasaini08/Leetcode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/snehasaini08/Leetcode/tree/master/0258-add-digits) |
+| [2427-number-of-common-factors](https://github.com/snehasaini08/Leetcode/tree/master/2427-number-of-common-factors) |
 ## Primality Test
 |  |
 | ------- |
@@ -186,4 +189,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/snehasaini08/Leetcode/tree/master/0070-climbing-stairs) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/snehasaini08/Leetcode/tree/master/2427-number-of-common-factors) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/snehasaini08/Leetcode/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
