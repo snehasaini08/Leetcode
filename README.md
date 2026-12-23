@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/snehasaini08/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/snehasaini08/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1539-kth-missing-positive-number](https://github.com/snehasaini08/Leetcode/tree/master/1539-kth-missing-positive-number) |
+| [1672-richest-customer-wealth](https://github.com/snehasaini08/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/snehasaini08/Leetcode/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/snehasaini08/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/snehasaini08/Leetcode/tree/master/0054-spiral-matrix) |
+| [1672-richest-customer-wealth](https://github.com/snehasaini08/Leetcode/tree/master/1672-richest-customer-wealth) |
 ## Ternary Search
 |  |
 | ------- |
