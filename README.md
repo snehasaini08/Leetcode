@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/snehasaini08/Leetcode/tree/master/0054-spiral-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/snehasaini08/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/snehasaini08/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/snehasaini08/Leetcode/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/snehasaini08/Leetcode/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/snehasaini08/Leetcode/tree/master/0283-move-zeroes) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/snehasaini08/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/snehasaini08/Leetcode/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/snehasaini08/Leetcode/tree/master/0169-majority-element) |
 | [0409-longest-palindrome](https://github.com/snehasaini08/Leetcode/tree/master/0409-longest-palindrome) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/snehasaini08/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/snehasaini08/Leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -37,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/snehasaini08/Leetcode/tree/master/0169-majority-element) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/snehasaini08/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/snehasaini08/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1859-sorting-the-sentence](https://github.com/snehasaini08/Leetcode/tree/master/1859-sorting-the-sentence) |
@@ -131,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/snehasaini08/Leetcode/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/snehasaini08/Leetcode/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -213,5 +217,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/snehasaini08/Leetcode/tree/master/0169-majority-element) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/snehasaini08/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/snehasaini08/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
