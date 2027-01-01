@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/snehasaini08/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/snehasaini08/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/snehasaini08/Leetcode/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/snehasaini08/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/snehasaini08/Leetcode/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/snehasaini08/Leetcode/tree/master/0283-move-zeroes) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/snehasaini08/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/snehasaini08/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/snehasaini08/Leetcode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/snehasaini08/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/snehasaini08/Leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/snehasaini08/Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/snehasaini08/Leetcode/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/snehasaini08/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/snehasaini08/Leetcode/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/snehasaini08/Leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/snehasaini08/Leetcode/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/snehasaini08/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/snehasaini08/Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/snehasaini08/Leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/snehasaini08/Leetcode/tree/master/0258-add-digits) |
